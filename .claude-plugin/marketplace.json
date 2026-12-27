@@ -1,0 +1,14 @@
+{
+  "name": "datamembership",
+  "owner": {
+    "name": "DataMembership",
+    "url": "https://datamembership.com"
+  },
+  "plugins": [
+    {
+      "name": "datamembership-consumer-data",
+      "source": "./",
+      "description": "Find UK consumers to market to: count people by age, homeowner status, property, lifestyle and postcode area, get an exact price, and order a file of mobile or landline numbers."
+    }
+  ]
+}

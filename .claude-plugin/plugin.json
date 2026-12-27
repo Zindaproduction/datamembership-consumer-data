@@ -1,0 +1,29 @@
+{
+  "name": "datamembership-consumer-data",
+  "displayName": "DataMembership Consumer Data Finder",
+  "version": "1.0.0",
+  "description": "Find UK consumers to market to: count people by age, homeowner status, property, lifestyle and postcode area, get an exact price, and order a file of mobile or landline numbers.",
+  "author": {
+    "name": "DataMembership",
+    "url": "https://datamembership.com"
+  },
+  "homepage": "https://datamembership.com/claude.php",
+  "license": "MIT",
+  "keywords": [
+    "consumer data",
+    "b2c",
+    "uk",
+    "homeowners",
+    "telemarketing",
+    "direct mail"
+  ],
+  "privacyPolicyUrl": "https://datamembership.com/privacy.php",
+  "repository": "https://github.com/Zindaproduction/datamembership-consumer-data",
+  "icon": "./.claude-plugin/icon.png",
+  "mcpServers": {
+    "datamembership": {
+      "type": "http",
+      "url": "https://datamembership.com/claude-mcp.php"
+    }
+  }
+}
