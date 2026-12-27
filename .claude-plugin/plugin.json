@@ -17,7 +17,7 @@
     "telemarketing",
     "direct mail"
   ],
-  "privacyPolicyUrl": "https://datamembership.com/privacy.php",
+  "privacyPolicyUrl": "https://datamembership.com/claude.php",
   "repository": "https://github.com/Zindaproduction/datamembership-consumer-data",
   "icon": "./.claude-plugin/icon.png",
   "mcpServers": {
